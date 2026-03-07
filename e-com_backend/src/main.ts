@@ -12,7 +12,7 @@ async function bootstrap() {
 
   app.enableCors({
     origin: [
-      'https://gsap-e-commerce.netlify.app',
+      'https://v0-cart.netlify.app/',
       'http://localhost:3000',
       '"http://127.0.0.1:3000",',
     ],
