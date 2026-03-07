@@ -12,9 +12,9 @@ async function bootstrap() {
 
   app.enableCors({
     origin: [
-      'https://v0-cart.netlify.app/',
+      'https://v0-cart.netlify.app',
       'http://localhost:3000',
-      '"http://127.0.0.1:3000",',
+      'http://127.0.0.1:3000',
     ],
     credentials: true,
   });
@@ -25,6 +25,7 @@ async function bootstrap() {
   const port = configService.get<number>('PORT') || 4000;
 
   await app.listen(process.env.PORT || 4000);
-  console.log(`Application is running on: http://localhost:${port}/api`);
+  console.log(`Application running on port ${port}`);
 }
+
 bootstrap();
